@@ -1,0 +1,92 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+min-height:100vh;
+background:linear-gradient(180deg,#ffd6e7,#fff0f7);
+overflow-x:hidden;
+padding:20px;
+}
+
+.container{
+max-width:420px;
+margin:auto;
+text-align:center;
+}
+
+h1{
+color:#ff4f91;
+margin-top:10px;
+}
+
+h2{
+color:#c2185b;
+margin-bottom:20px;
+}
+
+.slider{
+overflow:hidden;
+border-radius:20px;
+box-shadow:0 8px 20px rgba(0,0,0,.15);
+}
+
+.slides{
+display:flex;
+transition:transform .5s ease;
+}
+
+.slides img{
+width:100%;
+flex-shrink:0;
+aspect-ratio:1/1;
+object-fit:cover;
+}
+
+.love-btn{
+margin-top:20px;
+padding:12px 20px;
+border:none;
+border-radius:999px;
+background:#ff5fa2;
+color:white;
+cursor:pointer;
+font-size:16px;
+}
+
+.letter{
+display:none;
+background:white;
+margin-top:15px;
+padding:18px;
+border-radius:16px;
+line-height:1.7;
+box-shadow:0 4px 12px rgba(0,0,0,.08);
+}
+
+audio{
+width:100%;
+margin-top:20px;
+}
+
+.note{
+font-size:12px;
+margin-top:10px;
+color:#666;
+}
+
+.petal{
+position:fixed;
+top:-20px;
+font-size:22px;
+animation:fall linear forwards;
+}
+
+@keyframes fall{
+to{
+transform:translateY(110vh) rotate(360deg);
+}
+}
